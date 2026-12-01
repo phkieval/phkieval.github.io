@@ -9,6 +9,22 @@ nav_order: 2
 
 <!--[Research Statement](http://phkieval.com/assets/pdf/Research_Statement.pdf) -->
 
+<p><strong>Keys to addressable memory: Graded Retrieval and the Productivity of Computation</strong>
+
+<p>
+  <button class="btn " type="button" data-toggle="collapse" data-target="#collapse0" aria-expanded="false" aria-controls="collapse0">
+ Abstract
+  </button>
+</p>
+
+<div class="collapse" id="collapse0">
+  <div class="card card-body">
+   Gallistel and King (2009) argue for the necessity of a symbolic addressable memory from what they call the productivity of computation. Cognitive agents extract information from their environment, store it as records, and combine these records with information acquired later in a practically infinite variety of ways. Gallistel and King argue that only an addressable read/write memory makes this ability tractable, and that connectionism has no plausible model of such a memory system. I argue that their case rests on a false dichotomy between exact addressable memory and content-addressable memory. Self-attention in transformers implements key-value memory system that blurs this distinction. I give a precise account of how key-value memory vindicates a limitivist picture of the relation between neural network and symbolic architectures. Key-value memory can dynamically approximate exact addressable memory, achieving exact lookup only in the limiting case in which the cue-key match is maximally sharp such that all attention weight falls on the single value associated with the key that best matches a query.    
+  </div>
+</div>
+
+<p>
+
 <p><strong>Rationalization in Large Reasoning Models</strong>
 
 <p>
@@ -25,7 +41,7 @@ nav_order: 2
 
 <p>
 
-<strong>The Measure of a Manifold (under review)  </strong>
+<strong>The Measure of a Manifold (R&R)  </strong>
 
  <p> <button class="btn " type="button" data-toggle="collapse" data-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
  Abstract
